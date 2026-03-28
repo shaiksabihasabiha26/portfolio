@@ -5,9 +5,18 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  padding: "80px 20px"
+
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+    padding: "80px 20px"
+
+}
+html {
+  scroll-behavior: smooth;
+  padding: "80px 20px"
+
 }
